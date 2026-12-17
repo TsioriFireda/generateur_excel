@@ -1,0 +1,17 @@
+allowBuilds:
+  esbuild: true
+  lightningcss: true
+  protobufjs: true
+  unrs-resolver: true
+  workerd: true
+permissions:
+  '@prisma/orm-postgres':
+    skills: true
+  '@tanstack/devtools-vite':
+    skills: true
+  '@tanstack/react-router':
+    skills: true
+  '@tanstack/react-start':
+    skills: true
+  prisma:
+    skills: true
