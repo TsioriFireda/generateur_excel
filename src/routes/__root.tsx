@@ -28,6 +28,11 @@ export const Route = createRootRoute({
 				rel: "stylesheet",
 				href: appCss,
 			},
+			{
+				rel: "icon",
+				type: "image/xml+svg",
+				href: "/favicon.svg"
+			}
 		],
 	}),
 	shellComponent: RootDocument,
